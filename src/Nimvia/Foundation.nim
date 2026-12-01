@@ -1,3 +1,3 @@
-import ./Foundasion/core
+import Nimvia/Foundation/core
 
 export core
